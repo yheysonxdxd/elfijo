@@ -25,6 +25,3 @@ spring:
               uri: lb://ms-catalogo
               predicates:
                 - Path=/categoria/**
-              # Si tu servicio real no expone /categoria/...:
-              # filters:
-              #   - StripPrefix=1
